@@ -13,10 +13,10 @@ Os elementos da equipa encontram-se divididos em vários departamentos com funç
 
 | Nome | Descrição |
 | - | - |
-| REUNIOES | Funcionamento das Reuniões de equipa |
-| WORKFLOW | Definição do funcionamento da equipa em cada sprint |
-| DELEGAÇAO_TAREFAS | Gestão de tarefas da equipa |
 | CICLO_VIDA_ARTEFACTO | Regular o ciclo de vida dos artefactos |
+| DELEGAÇAO_TAREFAS | Gestão de tarefas da equipa |
 | INSPECAO_ARTEFACTO | Definir regras para regular as inspeções dos artefactos |
 | NOMENCLATURA_E_VERSOES | Definir as regras de nomenclatura dos nomes dos artefactos e as suas versões |
+| REUNIOES | Funcionamento das Reuniões de equipa |
+| WORKFLOW | Definição do funcionamento da equipa em cada sprint |
 
