@@ -8,7 +8,7 @@
 		* [Inspeção de Artefactos](https://github.com/GP-2020-9L/9Lives/wiki/GERAL_INSPE%C3%87AO_ARTEFACTO)
 		* [Nomenclaturas e Versões](https://github.com/GP-2020-9L/9Lives/wiki/GERAL_NOMENCLATURA_E_VERSOES)
 		* [Reuniões](https://github.com/GP-2020-9L/9Lives/wiki/GERAL_REUNIOES)
-		* [workflow](https://github.com/GP-2020-9L/9Lives/wiki/GERAL_WORKFLOW)
+		* [Workflow](https://github.com/GP-2020-9L/9Lives/wiki/GERAL_WORKFLOW)
 	* [Gestão]()
 		* [Contactar Cliente](https://github.com/GP-2020-9L/9Lives/wiki/GC_CONTACTAR_CLIENTE)
 		* [Troca de Cargos](https://github.com/GP-2020-9L/9Lives/wiki/GP_TROCA_CARGOS)
