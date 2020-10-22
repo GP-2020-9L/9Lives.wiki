@@ -6,6 +6,8 @@ Departamento de Engenharia Informática, Faculdade de Ciências e Tecnologias da
 
 </br>
 
+![](https://github.com/GP-2020-9L/9Lives/blob/main/doc/Qualidade/Logo.png)
+
 ---
 
 **Manual de Qualidade**
