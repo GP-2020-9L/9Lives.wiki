@@ -2,6 +2,7 @@
 	* [Tabela de Versões](https://github.com/GP-2020-9L/9Lives/wiki/MQ_TABELA_VERSAO)
 	* [Informação Geral](https://github.com/GP-2020-9L/9Lives/wiki/MQ_INFORMACAO_GERAL)
 	* [Geral](https://github.com/GP-2020-9L/9Lives/wiki/MQ_GERAL_PROCESSOS)
+		* [Adicionar Artefacto ao Repositório](https://github.com/GP-2020-9L/9Lives/wiki/GERAL_ADD_DOC)
 		* [Ciclo de Vida dos Artefactos](https://github.com/GP-2020-9L/9Lives/wiki/GERAL_CICLO_VIDA_ARTEFACTOS)
 		* [Delegação de Taregas](https://github.com/GP-2020-9L/9Lives/wiki/GERAL_DELEGACAO_TAREFAS)
 		* [Inspeção de Artefactos](https://github.com/GP-2020-9L/9Lives/wiki/GERAL_INSPE%C3%87AO_ARTEFACTO)
