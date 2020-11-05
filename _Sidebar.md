@@ -14,7 +14,7 @@
 		* [Contactar Cliente](https://github.com/GP-2020-9L/9Lives/wiki/GC_CONTACTAR_CLIENTE)
 		* [Troca de Cargos](https://github.com/GP-2020-9L/9Lives/wiki/GP_TROCA_CARGOS)
 		* [Documento de Troca de Cargos](https://github.com/GP-2020-9L/9Lives/wiki/GP_DOC_TROCA_CARGO)
-	* [Requisitos]()
+	* [Requisitos](https://github.com/GP-2020-9L/9Lives/wiki/MQ_REQ_PROCESSOS)
 	* [Implementação]()
 	* [Testes]()
 	* [Qualidade](https://github.com/GP-2020-9L/9Lives/wiki/MQ_QUA_PROCESSOS)
