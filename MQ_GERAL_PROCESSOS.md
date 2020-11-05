@@ -19,4 +19,3 @@ Os elementos da equipa encontram-se divididos em vários departamentos com funç
 | NOMENCLATURA_E_VERSOES | Definir as regras de nomenclatura dos nomes dos artefactos e as suas versões |
 | REUNIOES | Funcionamento das Reuniões de equipa |
 | WORKFLOW | Definição do funcionamento da equipa em cada sprint |
-
