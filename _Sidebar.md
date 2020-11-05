@@ -18,8 +18,6 @@
 	* [Implementação]()
 	* [Testes]()
 	* [Qualidade](https://github.com/GP-2020-9L/9Lives/blob/main/doc/Qualidade/Manual_Qualidade/Qualidade/QUA_DOC_DEPARTAMENTO.md)
-		* []
-
 	* [Templates]()
 		* [Template de Ata com Cliente](https://github.com/GP-2020-9L/9Lives/wiki/GERAL_TEMP_ATA_CLIENTE)
 		* [Template de Ata Interna](https://github.com/GP-2020-9L/9Lives/wiki/GERAL_TEMP_ATA_INTERNA)
