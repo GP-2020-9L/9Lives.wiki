@@ -1,4 +1,4 @@
-**DOC ID:** MQ_REQ_PROCESSOS
+**DOC ID:** REQ
 
 A equipa de Requisitos responsabiliza-se pela recolha e elaboração dos requisitos utilizados para a elaboração do produto e pelo design inicial (mockups) a mostrar ao cliente. Todos estes pontos servirão para a elaboração do Documento de Requisitos, no qual constarão também todas as tabelas com os casos de uso e os requisitos.  
 
