@@ -1,4 +1,4 @@
-**DOC ID:** MQ_QUA_PROCESSOS
+**DOC ID:** QUA
 
 A equipa de Qualidade é a responsável pelo gerenciamento e verificação que os processos estão a ser seguidos pela equipa inteira de modo a garantir uma presença mínima de defeitos no produto. Também é responsabilidade a elaboração e manutenção do Manual de Qualidade, a apuração e análise de métricas relativamente ao produto.  
 
