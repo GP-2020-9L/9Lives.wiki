@@ -10,7 +10,7 @@
 		* [Pandemia](https://github.com/GP-2020-9L/9Lives/wiki/GERAL_PANDEMIA_COVID)
 		* [Reuniões](https://github.com/GP-2020-9L/9Lives/wiki/GERAL_REUNIOES)
 		* [Workflow](https://github.com/GP-2020-9L/9Lives/wiki/GERAL_WORKFLOW)
-	* [Gestão]()
+	* [Gestão](https://github.com/GP-2020-9L/9Lives/wiki/MQ_GES_PROCESSOS)
 		* [Contactar Cliente](https://github.com/GP-2020-9L/9Lives/wiki/GC_CONTACTAR_CLIENTE)
 		* [Troca de Cargos](https://github.com/GP-2020-9L/9Lives/wiki/GP_TROCA_CARGOS)
 		* [Documento de Troca de Cargos](https://github.com/GP-2020-9L/9Lives/wiki/GP_DOC_TROCA_CARGO)
