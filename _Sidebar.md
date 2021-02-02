@@ -27,4 +27,5 @@
 		* [Template de Ata Interna](https://github.com/GP-2020-9L/9Lives/wiki/GERAL_TEMP_ATA_INTERNA)
 		* [Template Geral](https://github.com/GP-2020-9L/9Lives/wiki/GERAL_TEMP_GERAL)
 		* [Template de Processos](https://github.com/GP-2020-9L/9Lives/wiki/GERAL_TEMP_PROCESSOS)
+		* [Template de Troca de Cargos](https://github.com/GP-2020-9L/9Lives/wiki/TEMP_TROCA_CARGOS)
 
